@@ -1281,7 +1281,8 @@ public class MainActivity extends Activity {
         List<AppEntry> favApps = new ArrayList<>();
         List<AppEntry> otherApps = new ArrayList<>();
         for (AppEntry e : visibleApps()) {
-            if (favs.contains(e.packageName)) favApps.add(e);
+            if (favs.contains(e.pkg)) favApps.add(e);
+
             else otherApps.add(e);
         }
 
